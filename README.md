@@ -53,12 +53,19 @@ public static void main(String[] args) {
 
 output:
 Enter student name: Chaitra
+
 Enter marks in Subject 1: 90
+
 Enter marks in Subject 2: 85
+
 Enter marks in Subject 3: 95
 
 ----- Student Result -----
+
 Student Name: Chaitra
+
 Total Marks: 270
+
 Percentage: 90.0%
+
 Grade: A
